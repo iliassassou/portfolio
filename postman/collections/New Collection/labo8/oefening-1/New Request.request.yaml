@@ -1,0 +1,5 @@
+$kind: http-request
+url: https://dog.ceo/api/breed/affenpinscher/images/random/5
+method: GET
+examples: .resources/New Request.resources/examples
+order: 1000

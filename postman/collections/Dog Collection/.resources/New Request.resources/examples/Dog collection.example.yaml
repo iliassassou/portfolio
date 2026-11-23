@@ -1,0 +1,37 @@
+$kind: http-example
+request:
+  url: https://dog.ceo/api/breed/affenpinscher/images/random/5
+  method: GET
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    date: Mon, 16 Nov 2026 11:51:55 GMT
+    content-type: application/json
+    server: cloudflare
+    nel: '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+    cache-control: no-store
+    access-control-allow-origin: "*"
+    access-control-allow-methods: GET, OPTIONS, HEAD
+    access-control-expose-headers: "*"
+    cf-cache-status: DYNAMIC
+    speculation-rules: '"/cdn-cgi/speculation"'
+    report-to: '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KwVDQIiVofsNp%2FZmj2Nax%2FWsTebDXdvqaYXCEyTxk4yjp75bXHnntxuwdsFqY29lw6%2BZ%2BvszOVCwwPJTNbT%2BMIK5jNT%2BiPskLCXeK%2Bpw5DQPlBtCfV7e4zHj"}]}'
+    content-encoding: br
+    cf-ray: a5b6495bee0d4718-BRU
+    alt-svc: h3=":443"; ma=86400
+  body:
+    type: json
+    content: |-
+      {
+        "message": [
+          "https://images.dog.ceo/breeds/affenpinscher/n02110627_12973.jpg",
+          "https://images.dog.ceo/breeds/affenpinscher/n02110627_12997.jpg",
+          "https://images.dog.ceo/breeds/affenpinscher/n02110627_13590.jpg",
+          "https://images.dog.ceo/breeds/affenpinscher/n02110627_13060.jpg",
+          "https://images.dog.ceo/breeds/affenpinscher/n02110627_2894.jpg"
+        ],
+        "status": "success"
+      }
+order: 1000
