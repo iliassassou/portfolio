@@ -7,6 +7,9 @@
     <meta name="description" content="Bekijk de projecten en opdrachten van Ilias, student systeem- en netwerkbeheer aan AP Hogeschool.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/menu.js" defer></script>
+
 </head>
 <body class="bg-gray-50 text-gray-800 flex flex-col overflow-x-hidden">
 
@@ -39,17 +42,49 @@
                 <ul class="flex flex-col md:flex-row gap-2 md:gap-6 text-sm font-medium">
                     <li>
                         <a href="index.html" 
-                           class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]" 
-                           >Home</a>
+                           class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Home</a>
                     </li>
-                    <li>
-                        <a href="portfolio.html" 
-                           class="block px-3 py-2 rounded-md transition-colors text-[rgb(0,255,94)] font-semibold" aria-current="page">Portfolio</a>
+                    
+                    
+                    <li class="relative" id="portfolio-menu-item">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" 
+                               class="block px-3 py-2 rounded-md transition-colors text-[rgb(0,255,94)] font-semibold" 
+                               aria-current="page">Portfolio</a>
+                            <button type="button" 
+                                    id="submenu-knop" 
+                                    aria-expanded="false" 
+                                    aria-controls="portfolio-submenu"
+                                    class="px-2 py-2 text-[#e6edf3] hover:text-[rgb(0,255,94)] cursor-pointer">
+                                <span class="sr-only">Submenu projecten openen of sluiten</span>
+                                &#9662;
+                            </button>
+                        </div>
+
+                        
+                        <ul id="portfolio-submenu" 
+                            class="hidden md:absolute left-0 mt-1 w-56 bg-gray-900 border border-gray-700 rounded-md shadow-lg py-1 z-50">
+                            <li>
+                                <a href="project-webwiz.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Webwiz Netwerk</a>
+                            </li>
+                            <li>
+                                <a href="project-twee.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 2</a>
+                            </li>
+                            <li>
+                                <a href="project-drie.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 3</a>
+                            </li>
+                            <li>
+                                <a href="project-vier.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 4</a>
+                            </li>
+                            <li>
+                                <a href="project-vijf.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 5</a>
+                            </li>
+                            <li>
+                                <a href="project-zes.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 6</a>
+                            </li>
+                        </ul>
                     </li>
-                    <li>
-                        <a href="project.html" 
-                           class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Project</a>
-                    </li>
+
                     <li>
                         <a href="contact.html" 
                            class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Contact</a>
@@ -57,7 +92,6 @@
                 </ul>
             </nav>
 
-        </div>
     </header>
 
     
@@ -71,85 +105,28 @@
                     <div class="pb-2">
                         <h1 class="text-2xl font-bold text-gray-900">Mijn Portfolio</h1>
                     </div>
+
+                    <p id="melding" class="text-sm text-gray-500">Even geduld…</p>
                     
-                    <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 gap-4">
-                        
-                        <!-- Project 1 -->
-                        <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 1" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1 ">Project 1</h2>
-                                <p class="text-xs text-gray-500 ">Website gemaakt met HTML en CSS.</p>
-                            </div>
-                        </article>
+                    <div id="projecten-lijst" class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 gap-4"></div>
 
-                        <!-- Project 2 -->
+                    <template id="project-sjabloon">
                         <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 2" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1 ">Project 2</h2>
-                                <p class="text-xs text-gray-500 ">Responsive landing page ontwerp.</p>
-                            </div>
+                            <a data-veld="link" href="#" class="block group">
+                                <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square mb-2">
+                                    <img data-veld="afbeelding" src="" alt="" width="200" height="200" class="w-full h-full object-cover block">
+                                </figure>
+                                <div class="flex flex-col">
+                                    <h2 data-veld="titel" class="font-bold text-sm mb-1"></h2>
+                                    <p data-veld="samenvatting" class="text-xs text-gray-500"></p>
+                                </div>
+                            </a>
                         </article>
+                    </template>
 
-                        <!-- Project 3 -->
-                        <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 3" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1 ">Project 3</h2>
-                                <p class="text-xs text-gray-500">Javascript game applicatie.</p>
-                            </div>
-                        </article>
-
-                        <!-- Project 4 -->
-                        <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 4" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1 ">Project 4</h2>
-                                <p class="text-xs text-gray-500">Tailwind CSS labo oefening.</p>
-                            </div>
-                        </article>
-
-                        <!-- Project 5 -->
-                        <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 5" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1 ">Project 5</h2>
-                                <p class="text-xs text-gray-5002">E-commerce mockup concept.</p>
-                            </div>
-                        </article>
-
-                        <!-- Project 6 -->
-                        <article class="flex flex-col gap-2">
-                            <figure class="w-full bg-gray-100 border border-gray-700 rounded-md overflow-hidden aspect-square">
-                                <img src="images/images/Foto1.jpg" 
-                                     alt="Webproject 6" width="200" height="200" class="w-full h-full object-cover block">
-                            </figure>
-                            <div class="flex flex-col">
-                                <h2 class="font-bold text-sm mb-1">Project 6</h2>
-                                <p class="text-xs text-gray-500">UI/UX wireframe prototyping.</p>
-                            </div>
-                        </article>
-
-                       
-                    </div>
                 </section>
             </main>
+
             
             
 <aside class="md:col-span-1 p-6 h-fit">
@@ -158,7 +135,7 @@
         
         <figure class="w-[110px] h-[110px] min-w-[110px] rounded-full overflow-hidden border-2 border-[#34d399] bg-[#e5e5e5] grid place-items-center">
             
-            <img src="images/images/profesionele foto..png" 
+            <img src="images/images/profesionele-foto..png" 
                  alt="Profielfoto van Ilias" 
                  class="w-[82%] h-[82%] object-contain">
         </figure>

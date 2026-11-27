@@ -6,8 +6,8 @@ body {
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
-  background-color: #0d1117 !important;
-  color: #e6edf3 !important;
+  background-color: #0d1117;
+  color: #e6edf3 ;
 }
 header, footer {
     background-color: #161b22;
