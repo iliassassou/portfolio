@@ -3,42 +3,42 @@
     {
       "titel": "Webwiz Netwerk",
       "samenvatting": "Gestructureerd bekabeld kantoornetwerk in Packet Tracer.",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/webwiz.jpg",
       "alt": "Bekabelingsplan van het Webwiz kantoornetwerk in Packet Tracer",
       "link": "project-webwiz.html"
     },
     {
       "titel": "Thuislab Netwerk",
       "samenvatting": "De nieuwste projecten komen weldra online",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/Foto1.jpg",
       "alt": "Binnenkort beschikbaar",
       "link": "project-twee.html"
     },
     {
       "titel": "Project 3",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/Foto1.jpg",
       "alt": "Binnenkort beschikbaar",
       "link": "project-drie.html"
     },
     {
       "titel": "Project 4",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/Foto1.jpg",
       "alt": "Binnenkort beschikbaar",
       "link": "project-vier.html"
     },
     {
       "titel": "Project 5",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/Foto1.jpg",
       "alt": "Binnenkort beschikbaar",
       "link": "project-vijf.html"
     },
     {
       "titel": "Project 6",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/images/Foto1.jpg",
+      "afbeelding": "assets/images/Foto1.jpg",
       "alt": "Binnenkort beschikbaar",
       "link": "project-zes.html"
     }
