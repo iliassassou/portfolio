@@ -7,17 +7,26 @@
     <meta name="description" content="Uitgebreide uitleg en resultaten van een project uit het portfolio van Ilias, student systeem- en netwerkbeheer.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+
     <script defer src="js/menu.js" ></script>
+    <script defer src="js/dark.mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 
 <body class="bg-gray-50 text-gray-800 flex flex-col overflow-x-hidden">
 
     
-<header class="w-full bg-white border-b border-gray-200 py-4 shadow-xs">
+<header class="w-full bg-white dark:bg-[#161b22] border-b border-gray-300 dark:border-gray-700 py-4 shadow-xs">
         <div class="max-w-6xl mx-auto px-4 flex flex-wrap justify-between items-center relative">
             
             
-                <a href="index.html" class="flex items-center gap-3 font-bold text-xl hover:text-[rgb(0,255,94)] text-[#e6edf3]">
+                <a href="index.html" class="flex items-center gap-3 font-bold text-xl hover:text-[rgb(0,255,94)] text-gray-900 dark:text-[#e6edf3]">
                     <img src="assets/images/logo_transparente.png" alt="Logo Iliass Portfolio" width="40" height="40" class="block">
                     <span class="capitalize ">iliass portfolio</span>
                 </a>
@@ -42,13 +51,16 @@
 <nav aria-label="Hoofdmenu" class="w-full md:w-auto hidden peer-checked:block md:block mt-4 md:mt-0">
     <ul class="flex flex-col md:flex-row gap-2 md:gap-6 text-sm font-medium">
         <li>
+            <button id="modus-knop" type="button" class="rounded-lg border border-gray-300 bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-900 hover:bg-gray-200 dark:border-gray-700 dark:bg-gray-900 dark:text-[#e6edf3] dark:hover:text-[rgb(0,255,94)]">Donkere modus</button>
+        </li>
+        <li>
             <a href="index.html" 
-               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">home</a>
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-gray-900 dark:text-[#e6edf3] capitalize">home</a>
         </li>
 
         <li class="group relative">
             <a href="portfolio.html" 
-               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">portfolio ▾</a>
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-gray-900 dark:text-[#e6edf3] capitalize">portfolio ▾</a>
 
             <ul class="hidden md:group-hover:block md:group-focus-within:block md:absolute left-0 top-full w-56 bg-gray-900 border border-gray-700 rounded-md shadow-lg py-1 z-50">
 
@@ -75,7 +87,7 @@
 
         <li>
             <a href="contact.html" 
-               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">contact</a>
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-gray-900 dark:text-[#e6edf3] capitalize">contact</a>
         </li>
     </ul>
 </nav>
@@ -91,7 +103,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 flex-grow">
             
             
-            <main class="md:col-span-2 bg-white p-6 rounded-lg border border-gray-700 shadow-xs">
+            <main class="bg-white dark:bg-[#161b22] dark:border-gray-700 md:col-span-2 bg-white p-6 rounded-lg border border-gray-700 shadow-xs">
 
                 <section>
                    
@@ -106,14 +118,14 @@
                     </figure>
 
                     <article class="mt-3 rounded-lg p-4 border border-gray-700">
-                        <h2 class="text-2xl text-gray-600 font-semibold">Over het project
-</h2>
-                        <p class="text-gray-600 mt-3">Ik ontwikkelde deze portfoliowebsite in Visual Studio Code om mijn labo-opdrachten en vaardigheden als student Systeem- en Netwerkbeheer te tonen. De pagina's zijn opgebouwd met semantische HTML en gestyled met Tailwind CSS voor een overzichtelijke weergave op zowel computer als smartphone. Daarnaast gebruikte ik JavaScript en JSON om mijn projecten dynamisch in te laden en live gegevens uit een API te tonen.
-</p>
+                        <h2 class="text-2xl text-gray-900 dark:text-[#e6edf3] font-semibold">Over het project</h2>
+
+                        <p class="text-gray-900 dark:text-[#e6edf3] mt-3">Ik ontwikkelde deze portfoliowebsite in Visual Studio Code om mijn labo-opdrachten en vaardigheden als student Systeem- en Netwerkbeheer te tonen. De pagina's zijn opgebouwd met semantische HTML en gestyled met Tailwind CSS voor een overzichtelijke weergave op zowel computer als smartphone. Daarnaast gebruikte ik JavaScript en JSON om mijn projecten dynamisch in te laden en live gegevens uit een API te tonen.</p>
+
                     </article>
 
                 <div class="mt-3 rounded-lg p-4 border border-gray-700">
-                        <h3 class="text-sm font-bold text-gray-300 mb-2">Gebruikte technologieën</h3>
+                        <h3 class="text-sm font-bold text-gray-900 dark:text-[#e6edf3] mb-2">Gebruikte technologieën</h3>
                     <div class="flex flex-wrap gap-2">
                         <span class="px-3 py-1 text-xs font-medium bg-gray-900 border border-gray-700 rounded-md text-gray-300">HTML5</span>
                         <span class="px-3 py-1 text-xs font-medium bg-gray-900 border border-gray-700 rounded-md text-gray-300">Tailwind CSS</span>
@@ -122,8 +134,8 @@
                     </div>
 
                     <div class="mt-6">
-                        <h3 class="text-sm font-bold text-gray-300 mb-2">Belangrijkste onderdelen</h3>
-                        <ul class="space-y-2 text-sm text-gray-300">
+                        <h3 class="text-sm font-bold text-gray-900 dark:text-[#e6edf3] mb-2">Belangrijkste onderdelen</h3>
+                        <ul class="space-y-2 text-sm text-gray-900 dark:text-[#e6edf3]">
                             <li>• Semantische HTML-structuur en toegankelijke navigatie met toetsenbordondersteuning.</li>
                             <li>• Responsieve lay-out met Tailwind CSS voor mobiel en desktop.</li>
                             <li>• Dynamisch laden van projectkaarten uit een lokaal JSON-bestand en live API-koppeling..</li>
@@ -179,12 +191,12 @@
     </div>
 
    
-    <footer class="w-full -600 text-white py-6 mt-auto">
+    <footer class="w-full text-white py-6   bg-white dark:bg-[#161b22] border-b border-gray-300 dark:border-gray-700 mt-auto">
         <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm font-medium">
-            <p>&copy; 2026 Iliass</p>
-            <p>Labo 4 — Webtechnologie intro</p>    
+            <p class="text-gray-900 dark:text-[#e6edf3]">&copy; <span data-jaar>2026</span> Iliass</p>
+            <p class="text-gray-900 dark:text-[#e6edf3]">Labo 4 — Webtechnologie intro</p>    
         </div>
-    </footer>
+    </footer> 
 
 </body>
 
