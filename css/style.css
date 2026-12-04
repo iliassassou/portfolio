@@ -2,7 +2,7 @@
 body {
   background-image: 
     linear-gradient(rgba(13, 17, 23, 0.55), rgba(13, 17, 23, 0.55)),
-    url("../images/background.jpeg");
+    url("../assets/background.webp");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;

@@ -3,42 +3,42 @@
     {
       "titel": "Webwiz Netwerk",
       "samenvatting": "Gestructureerd bekabeld kantoornetwerk in Packet Tracer.",
-      "afbeelding": "assets/images/webwiz.jpg",
+      "afbeelding": "assets/images/webwiz.webp",
       "alt": "Bekabelingsplan van het Webwiz kantoornetwerk in Packet Tracer",
       "link": "project-webwiz.html"
     },
     {
       "titel": "Thuislab Netwerk",
       "samenvatting": "De nieuwste projecten komen weldra online",
-      "afbeelding": "assets/images/Foto1.jpg",
-      "alt": "Binnenkort beschikbaar",
+      "afbeelding": "assets/images/vscode-html-portfolio-code.webp",
+      "alt": "Schermafbeelding van HTML-code en de mappenstructuur van mijn portfolio in Visual Studio Code",
       "link": "project-twee.html"
     },
     {
       "titel": "Project 3",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/Foto1.jpg",
+      "afbeelding": "assets/images/cybersecurity-schild-slot.webp",
       "alt": "Binnenkort beschikbaar",
       "link": "project-drie.html"
     },
     {
       "titel": "Project 4",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/Foto1.jpg",
+      "afbeelding": "assets/images/datacenter-serverracks.webp",
       "alt": "Binnenkort beschikbaar",
       "link": "project-vier.html"
     },
     {
       "titel": "Project 5",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/Foto1.jpg",
+      "afbeelding": "assets/images/cybersecurity-schild-slot.webp",
       "alt": "Binnenkort beschikbaar",
       "link": "project-vijf.html"
     },
     {
       "titel": "Project 6",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "assets/images/Foto1.jpg",
+      "afbeelding": "assets/images/datacenter-serverracks.webp",
       "alt": "Binnenkort beschikbaar",
       "link": "project-zes.html"
     }

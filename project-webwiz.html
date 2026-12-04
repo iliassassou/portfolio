@@ -7,7 +7,7 @@
     <meta name="description" content="Uitgebreide uitleg en resultaten van een project uit het portfolio van Ilias, student systeem- en netwerkbeheer.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/menu.js" defer></script>
+    <script defer src="js/menu.js" ></script>
 </head>
 
 <body class="bg-gray-50 text-gray-800 flex flex-col overflow-x-hidden">
@@ -17,9 +17,9 @@
         <div class="max-w-6xl mx-auto px-4 flex flex-wrap justify-between items-center relative">
             
             
-                <a href="index.html" class="flex items-center gap-3 font-bold text-xl text-white hover:text-[rgb(0,255,94)] text-[#e6edf3]">
+                <a href="index.html" class="flex items-center gap-3 font-bold text-xl hover:text-[rgb(0,255,94)] text-[#e6edf3]">
                     <img src="assets/images/logo_transparente.png" alt="Logo Iliass Portfolio" width="40" height="40" class="block">
-                    <span>Iliass Portfolio</span>
+                    <span class="capitalize ">iliass portfolio</span>
                 </a>
             
             
@@ -39,56 +39,47 @@
 
             
             
-            <nav class="w-full md:w-auto hidden peer-checked:block md:block mt-4 md:mt-0">
-                <ul class="flex flex-col md:flex-row gap-2 md:gap-6 text-sm font-medium">
-                    <li>
-                        <a href="index.html" 
-                           class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Home</a>
-                    </li>
-                    
-                    <li class="relative" id="portfolio-menu-item">
-                        <div class="flex items-center">
-                            <a href="portfolio.html" 
-                               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Portfolio</a>
-                            <button type="button" 
-                                    id="submenu-knop" 
-                                    aria-expanded="false" 
-                                    aria-controls="portfolio-submenu"
-                                    class="px-2 py-2 text-[#e6edf3] hover:text-[rgb(0,255,94)] cursor-pointer">
-                                <span class="sr-only">Submenu projecten openen of sluiten</span>
-                                &#9662;
-                            </button>
-                        </div>
+<nav aria-label="Hoofdmenu" class="w-full md:w-auto hidden peer-checked:block md:block mt-4 md:mt-0">
+    <ul class="flex flex-col md:flex-row gap-2 md:gap-6 text-sm font-medium">
+        <li>
+            <a href="index.html" 
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">home</a>
+        </li>
 
-                        <ul id="portfolio-submenu" 
-                            class="hidden md:absolute left-0 mt-1 w-56 bg-gray-900 border border-gray-700 rounded-md shadow-lg py-1 z-50">
-                            <li>
-                                <a href="project-webwiz.html" class="block px-4 py-2 text-xs text-[rgb(0,255,94)] font-semibold" aria-current="page">Webwiz Netwerk</a>
-                            </li>
-                            <li>
-                                <a href="project-twee.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 2</a>
-                            </li>
-                            <li>
-                                <a href="project-drie.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 3</a>
-                            </li>
-                            <li>
-                                <a href="project-vier.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 4</a>
-                            </li>
-                            <li>
-                                <a href="project-vijf.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 5</a>
-                            </li>
-                            <li>
-                                <a href="project-zes.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)]">Project 6</a>
-                            </li>
-                        </ul>
-                    </li>
+        <li class="group relative">
+            <a href="portfolio.html" 
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">portfolio ▾</a>
 
-                    <li>
-                        <a href="contact.html" 
-                           class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3]">Contact</a>
-                    </li>
-                </ul>
-            </nav>
+            <ul class="hidden md:group-hover:block md:group-focus-within:block md:absolute left-0 top-full w-56 bg-gray-900 border border-gray-700 rounded-md shadow-lg py-1 z-50">
+
+                <li>
+                    <a href="project-webwiz.html" class="block px-4 py-2 text-xs text-[rgb(0,255,94)] font-semibold capitalize" aria-current="page"><span>• </span>webwiz netwerk</a>
+                </li>
+                <li>
+                    <a href="project-website.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)] capitalize"><span>• </span>portfoliowebsite</a>
+                </li>
+                <li>
+                    <a href="project-drie.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)] capitalize"><span>• </span>project 3</a>
+                </li>
+                <li>
+                    <a href="project-vier.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)] capitalize"><span>• </span>project 4</a>
+                </li>
+                <li>
+                    <a href="project-vijf.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)] capitalize"><span>• </span>project 5</a>
+                </li>
+                <li>
+                    <a href="project-zes.html" class="block px-4 py-2 text-xs text-[#e6edf3] hover:text-[rgb(0,255,94)] capitalize"><span>• </span>project 6</a>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="contact.html" 
+               class="block px-3 py-2 rounded-md transition-colors hover:text-[rgb(0,255,94)] text-[#e6edf3] capitalize">contact</a>
+        </li>
+    </ul>
+</nav>
+
 
 
         </div>
@@ -99,19 +90,62 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 flex-grow">
             
             
-            <main class="md:col-span-2 bg-white p-6 rounded-lg border border-gray-700 shadow-xs">
+                        <main class="md:col-span-2 bg-white p-6 rounded-lg border border-gray-700 shadow-xs">
 
-                <section>
+                <section aria-labelledby="slideshow-titel">
                    
-                    <h1 class="text-2xl font-bold mb-4">Webwiz Netwerk Opbouwen</h1>
+                    <h1 id="slideshow-titel" class="text-2xl font-bold mb-4">Webwiz Netwerk Opbouwen</h1>
                     
-                    <figure class="mt-3 rounded-lg border border-gray-700">
-                        <img src="assets/images/webwiz-foto.webp" 
-                             alt="Bekabelingsplan van het Webwiz kantoornetwerk in Packet Tracer" 
-                             width="600" 
-                             height="337"
-                             class="w-full max-w-full aspect-video rounded-md shadow-xs object-cover block">
-                    </figure>
+                    <div 
+                        tabindex="0" 
+                        role="region" 
+                        aria-label="Schermafbeeldingen van mijn project"
+                        class="mt-3 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-700 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">
+
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img 
+                                src="assets/images/webwiz-foto.webp" 
+                                alt="Bekabelingsplan van het Webwiz kantoornetwerk in Packet Tracer" 
+                                width="600" 
+                                height="337" 
+                                fetchpriority="high"
+                                class="aspect-video w-full object-contain bg-[#0d1117] block">
+                            <figcaption class="p-3 text-sm text-gray-300">Dia 1 van 3: bekabelingsplan van het kantoornetwerk in Cisco Packet Tracer</figcaption>
+                        </figure>
+
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img 
+                                src="assets/images/webwiz-aankooplijst-bekabeling.webp" 
+                                alt="Aankooplijst voor gestructureerde bekabeling van het project Webwiz met prijzen en aantallen" 
+                                loading="lazy"
+                                width="600" 
+                                height="425" 
+                                class="aspect-video w-full object-contain bg-[#0d1117] block">
+                            <figcaption class="p-3 text-sm text-gray-300">Dia 2 van 3: aankooplijst voor de gestructureerde bekabeling van de 4de verdieping</figcaption>
+                        </figure>
+
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img 
+                                src="assets/images/webwiz-patchplan-tabel.webp" 
+                                alt="Overzichtstabel van het patchplan met kantoornummers, patchpanelpoorten, wall mounts en switch-koppelingen" 
+                                loading="lazy"
+                                width="600" 
+                                height="325" 
+                                class="aspect-video w-full object-contain bg-[#0d1117] block">
+                            <figcaption class="p-3 text-sm text-gray-300">Dia 3 van 3: gedetailleerd patchplan met de koppeling tussen poorten en switches</figcaption>
+                        </figure>
+                    </div>
+
+                    <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full bg-gray-900 border border-gray-700 text-gray-300 hover:text-[rgb(0,255,94)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">
+                            <span class="sr-only">Dia </span>1</a>
+
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full bg-gray-900 border border-gray-700 text-gray-300 hover:text-[rgb(0,255,94)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">
+                            <span class="sr-only">Dia </span>2</a>
+
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full bg-gray-900 border border-gray-700 text-gray-300 hover:text-[rgb(0,255,94)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">
+                            <span class="sr-only">Dia </span>3</a>
+                    </nav>
 
                     <article class="mt-3 rounded-lg p-4 border border-gray-700">
                         <h2 class="text-2xl text-gray-600 font-semibold">Gestructureerd bekabelen voor Webwiz</h2>
@@ -142,6 +176,7 @@
 
             </main>
 
+
             
             
 <aside class="md:col-span-1 p-6 h-fit">
@@ -150,7 +185,7 @@
         
         <figure class="w-[110px] h-[110px] min-w-[110px] rounded-full overflow-hidden border-2 border-[#34d399] bg-[#e5e5e5] grid place-items-center">
             
-            <img src="assets/images/profesionele-foto..png" 
+            <img src="assets/images/profesionele-foto.webp" 
                  alt="Profielfoto van Ilias" 
                  class="w-[82%] h-[82%] object-contain">
         </figure>
@@ -164,12 +199,8 @@
 
     <div class="mt-5 pt-2 space-y-3 text-sm text-gray-300">
 
-        <div class="flex items-center gap-4 mb-4 mt-4">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
-            </svg>
-            <a href="tel:+32465430621" class="hover:text-[rgb(0,255,94)] text-[#e6edf3]">+32 465 43 06 21</a>
-        </div>
+
+
 
         <div class="flex items-center gap-4 mb-4">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
