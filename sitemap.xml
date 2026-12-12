@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/portfolio.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-webwiz.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-website.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-drie.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-vier.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-vijf.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/project-zes.html</loc>
   </url>
   <url>
-    <loc>https://netlify.app</loc>
+    <loc>https://iliassassou.netlify.app/contact.html</loc>
   </url>
 </urlset>
