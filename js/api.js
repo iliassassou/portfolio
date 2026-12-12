@@ -1,39 +1,43 @@
+const apiForm = document.querySelector("#api-form"); // HTML-elementen ophalen
+const apiInput = document.querySelector("#api-input");
 const apiMelding = document.querySelector("#api-melding");
 const apiLijst = document.querySelector("#api-lijst");
 const apiSjabloon = document.querySelector("#api-sjabloon");
 
-const apiUrl = "https://dns.google/resolve?name=ap.be&type=A";
+function zoekDns(domein) { // Functie om het IP-adres van een domein op te zoeken
+    apiLijst.innerHTML = "";
+    apiMelding.textContent = "Even geduld…";
 
-fetch(apiUrl)
-    .then(response => {
-        if (!response.ok) {
-            throw new Error(`HTTP-fout! Status: ${response.status}`);
-        }
-        return response.json();
-    })
-    .then(result => {
-        const antwoorden = result.Answer;
+    const schoonDomein = domein.trim();
 
+    fetch(`https://dns.google/resolve?name=${encodeURIComponent(schoonDomein)}&type=A`)
+        .then(response => {
+            if (!response.ok) throw new Error(response.status);
+            return response.json();
+        })
+        .then(result => {
+            if (!result.Answer) { // Controleren of er resultaten zijn gevonden
+                apiMelding.textContent = `Geen DNS-records gevonden voor "${schoonDomein}".`;
+                return;
+            }
 
-        if (!antwoorden || antwoorden.length === 0) {
-            apiMelding.textContent = "Geen DNS-records gevonden.";
-            return;
-        }
+            apiMelding.textContent = "";
 
+            for (const record of result.Answer) { // Elk resultaat tonen met de template
+                const kaart = apiSjabloon.content.cloneNode(true);
+                kaart.querySelector('[data-veld="name"]').textContent = record.name;
+                kaart.querySelector('[data-veld="data"]').textContent = record.data;
+                apiLijst.append(kaart);
+            }
+        })
+        .catch(() => {
+            apiMelding.textContent = "Het ophalen van de DNS-gegevens is mislukt.";
+        });
+}
 
-        apiMelding.textContent = "";
+apiForm.addEventListener("submit", (event) => { // Formulier verzenden zonder de pagina te herladen
+    event.preventDefault();
+    zoekDns(apiInput.value);
+});
 
-        for (const record of antwoorden) {
-            const kaart = apiSjabloon.content.cloneNode(true);
-
-            kaart.querySelector('[data-veld="name"]').textContent = record.name;
-            kaart.querySelector('[data-veld="data"]').textContent = record.data;
-
-            apiLijst.append(kaart);
-        }
-    })
-    .catch(fout => {
-
-        apiMelding.textContent = "Het ophalen van de DNS-gegevens is mislukt.";
-        console.error("Fout bij ophalen DNS API:", fout);
-    });
+zoekDns("google.com");
